@@ -2,7 +2,7 @@ import org.gradle.api.tasks.testing.logging.TestLogEvent
 
 plugins {
     java
-    id("io.qameta.allure") version "2.12.0"
+    id("io.qameta.allure") version "4.3.1"
 }
 
 group = "io.eroshenkoam"
@@ -26,7 +26,7 @@ allure {
         autoconfigure.set(true)
         aspectjWeaver.set(true)
         frameworks {
-            junit5 {
+            jupiter {
                 adapterVersion.set(allureVersion)
             }
         }
